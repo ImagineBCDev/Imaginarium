@@ -11,7 +11,7 @@ Last audited: 2026-05-14 (custom domain live; HTTPS enforced; Visit-The-Town CTA
 - **Custom domain**: `imaginebc.net` is live. `www.imaginebc.net` redirects to apex. `http://` auto-redirects to `https://`. Cert issued by Let's Encrypt via GitHub Pages.
 - **HTTPS enforced** on the GitHub Pages settings.
 - **Staging gate removed**: password gate (`Spurs!1111`) and `noindex` meta tags both gone. Site is publicly indexable.
-- **Visit-The-Town CTAs** routed to production visitor center: `https://frontend-dev.imaginebc.io/visit` (Erik confirmed live 2026-05-14).
+- **Visit-The-Town CTAs** routed to the visitor center. 2026-05-14: `https://frontend-dev.imaginebc.io/visit`. **2026-12-01: moved to `https://frontend-demo.imaginebc.io/visit`** (the visitor center is DEMO-only since 2026-11-27).
 - **Canonical / OG / Twitter meta tags** all on `https://imaginebc.net/`.
 
 ### DNS infrastructure (GoDaddy)
@@ -40,7 +40,7 @@ The Coming Soon page at `https://imaginebc.net/visit.html` is **kept in the repo
 **Re-activation path** if needed:
 
 ```
-href="https://frontend-dev.imaginebc.io/visit"  →  href="visit.html"
+href="https://frontend-demo.imaginebc.io/visit"  →  href="visit.html"
 ```
 
 Single find-and-replace in `index.html`. 11 CTAs flip back to the local placeholder.
@@ -85,4 +85,4 @@ Six `href="#"` references in `index.html` remain by design:
 - [ ] Submit sitemap to Google Search Console (now that the site is indexable, this surfaces it in search faster)
 - [ ] (Optional) Add four AAAA records at GoDaddy for IPv6 coverage (~5% of visitors)
 - [ ] (Optional) Refresh `og:image` with dated launch art if a press push warrants a distinctive social-share image
-- [ ] Monitor: when Erik's visitor center moves from `frontend-dev.imaginebc.io/visit` to a production URL, single find-and-replace updates all 11 CTAs
+- [ ] Monitor: when the visitor center moves from `frontend-demo.imaginebc.io/visit` to a production URL, single find-and-replace updates all 11 CTAs

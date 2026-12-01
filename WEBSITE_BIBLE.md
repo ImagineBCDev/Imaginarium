@@ -29,7 +29,7 @@ The site previously modeled creators as a **binary** — you either own a buildi
 
 - **Fonts:** Playfair Display (display headings) + Inter (body). **Style:** dark, painterly medieval-fantasy "Imaginarium town" art at golden hour, globally-diverse cast.
 - **Single-file site:** all HTML + `<style>` + `<script>` inline in `index.html`. No build step.
-- **Every CTA routes to** `https://frontend-dev.imaginebc.io/visit` (the one deliberate doorway).
+- **Every CTA routes to** `https://frontend-demo.imaginebc.io/visit` (the one deliberate doorway). **Changed 2026-12-01 (Erik):** it was `frontend-dev.imaginebc.io/visit`. The visitor center was closed on QA (DEV), STAGE and PRODUCTION on 2026-11-27 and answers only on DEMO, so the DEV address returned 404 on every visitor call.
 - **Paths are relative** (GitHub Pages serves the mirror at the `/Imaginarium/` subpath).
 - **Meta/headline:** kept on the existing "world's first Behavioral Intelligence Platform powered by a creator economy" line (Option 3 deferred — do **not** change `<title>`/OG/Twitter/canonical until a live ScoutX client exists).
 

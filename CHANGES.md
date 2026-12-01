@@ -1,3 +1,7 @@
+## 2026-12-01 - Visit The Town now points at DEMO
+
+All 14 `Visit The Town` / `Get Discovered` links in `index.html` changed from `https://frontend-dev.imaginebc.io/visit` to `https://frontend-demo.imaginebc.io/visit`. The visitor center is closed everywhere except DEMO (2026-11-27), so the DEV address answered 404 on every visitor call.
+
 # Changes — Ember 11 Polish Pass on Erik's Claude's New Direction
 
 **Date:** 2026-04-26
